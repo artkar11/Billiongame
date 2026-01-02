@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "netlify": "^23.13.0"
+  },
+  "_npx": {
+    "packages": [
+      "netlify"
+    ]
+  }
+}

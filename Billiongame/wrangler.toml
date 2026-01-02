@@ -1,0 +1,12 @@
+name = "billionaire-game"
+compatibility_date = "2024-01-01"
+main = "functions/api/[[path]].js"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "miliorder_database0"
+database_id = "d0813638-a21c-4fc5-a799-75d8654407"
+
+[site]
+bucket = "./public"
+entry-point = "./functions"
